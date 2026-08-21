@@ -1,0 +1,15 @@
+package com.kaushal.blogapplication.DTO;
+
+import lombok.Getter;
+import lombok.Setter;
+
+@Setter
+@Getter
+public class UserDTO {
+    private Long id;
+    private String name;
+    private String email;
+    private String password;
+    private int age;
+    private String gender;
+}
