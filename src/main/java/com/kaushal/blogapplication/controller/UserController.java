@@ -3,6 +3,7 @@ package com.kaushal.blogapplication.controller;
 import com.kaushal.blogapplication.DTO.CustomResponse;
 import com.kaushal.blogapplication.DTO.UserDTO;
 import com.kaushal.blogapplication.services.UserService;
+import jakarta.validation.Valid;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
@@ -20,13 +21,13 @@ public class UserController {
     }
 
     @PostMapping("/create")
-    public ResponseEntity<UserDTO> createUser(@RequestBody UserDTO userDTO) {
+    public ResponseEntity<UserDTO> createUser(@Valid @RequestBody UserDTO userDTO) {
         UserDTO user = userService.createUser(userDTO);
         return new ResponseEntity<>(user, HttpStatus.CREATED);
     }
 
     @PutMapping("/update/{userId}")
-    public ResponseEntity<UserDTO> updateUser(@RequestBody UserDTO userDTO, @PathVariable Long userId) {
+    public ResponseEntity<UserDTO> updateUser(@Valid @RequestBody UserDTO userDTO, @PathVariable Long userId) {
         UserDTO updatedUser = userService.updateUser(userDTO, userId);
         return new ResponseEntity<>(updatedUser, HttpStatus.OK);
     }
@@ -48,7 +49,7 @@ public class UserController {
     @DeleteMapping("/deleteUser/{userId}")
     public ResponseEntity<CustomResponse> deleteUser(@PathVariable Long userId) {
         userService.deleteUser(userId);
-        return new ResponseEntity<CustomResponse>(new CustomResponse("User Deleted successfully.", true), HttpStatus.OK);
+        return new ResponseEntity<CustomResponse>(new CustomResponse(HttpStatus.NOT_FOUND,"User Deleted successfully.", true), HttpStatus.OK);
     }
 
 }

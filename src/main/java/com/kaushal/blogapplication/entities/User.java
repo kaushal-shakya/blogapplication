@@ -1,11 +1,12 @@
 package com.kaushal.blogapplication.entities;
 
-import jakarta.persistence.Column;
-import jakarta.persistence.Entity;
-import jakarta.persistence.Table;
+import jakarta.persistence.*;
 import lombok.Getter;
 import lombok.Setter;
 import lombok.ToString;
+
+import java.util.ArrayList;
+import java.util.List;
 
 @Getter
 @Setter
@@ -22,4 +23,7 @@ public class User extends BaseModel {
 
     @ToString.Exclude // exclude the gender from auto-generated toString method
     private String gender;
+
+    @OneToMany(mappedBy = "user", cascade = CascadeType.ALL)
+    private List<Post> postList  = new ArrayList<>();
 }

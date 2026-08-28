@@ -16,6 +16,8 @@ public class BaseModel {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     public long id;
+    @Column(nullable = false, updatable = false )
     public LocalDateTime CreatedOn;
+    @Column(nullable = false)
     public LocalDateTime ModifiedOn;
 }
