@@ -1,4 +1,4 @@
-package com.kaushal.blogapplication.DTO;
+package com.kaushal.blogapplication.dto;
 
 
 import lombok.AllArgsConstructor;

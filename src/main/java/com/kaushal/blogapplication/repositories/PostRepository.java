@@ -9,7 +9,7 @@ import java.util.List;
 
 public interface PostRepository extends JpaRepository<Post, Long> {
 
-    List<Post> findPostsByUser(User user);
+    List<Post> findByUser(User user);
 
-    List<Category> findCategoriesByUser(Category category);
+    List<Post> findByCategory(Category category);
 }

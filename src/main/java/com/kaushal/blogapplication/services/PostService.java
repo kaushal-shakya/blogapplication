@@ -1,7 +1,6 @@
 package com.kaushal.blogapplication.services;
 
-import com.kaushal.blogapplication.DTO.PostDTO;
-import com.kaushal.blogapplication.entities.Post;
+import com.kaushal.blogapplication.dto.PostDTO;
 
 import java.util.List;
 

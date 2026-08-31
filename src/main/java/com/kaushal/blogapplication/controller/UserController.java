@@ -1,7 +1,7 @@
 package com.kaushal.blogapplication.controller;
 
-import com.kaushal.blogapplication.DTO.CustomResponse;
-import com.kaushal.blogapplication.DTO.UserDTO;
+import com.kaushal.blogapplication.dto.CustomResponse;
+import com.kaushal.blogapplication.dto.UserDTO;
 import com.kaushal.blogapplication.services.UserService;
 import jakarta.validation.Valid;
 import org.springframework.http.HttpStatus;

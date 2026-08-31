@@ -1,6 +1,6 @@
 package com.kaushal.blogapplication.services;
 
-import com.kaushal.blogapplication.DTO.UserDTO;
+import com.kaushal.blogapplication.dto.UserDTO;
 
 import java.util.List;
 

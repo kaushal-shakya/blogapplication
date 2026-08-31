@@ -1,6 +1,6 @@
 package com.kaushal.blogapplication.serviceimpl;
 
-import com.kaushal.blogapplication.DTO.CategoryDTO;
+import com.kaushal.blogapplication.dto.CategoryDTO;
 import com.kaushal.blogapplication.entities.Category;
 import com.kaushal.blogapplication.exceptions.ResourceNotFoundException;
 import com.kaushal.blogapplication.repositories.CategoryRepository;

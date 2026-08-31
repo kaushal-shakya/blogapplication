@@ -1,4 +1,4 @@
-package com.kaushal.blogapplication.DTO;
+package com.kaushal.blogapplication.dto;
 
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.Size;
@@ -8,7 +8,7 @@ import lombok.Setter;
 @Getter
 @Setter
 public class CategoryDTO {
-    private Long id;
+    private Long categoryId;
 
     @NotBlank
     @Size(min = 4, message = "Category name must be at least 4 characters long")

@@ -1,17 +1,14 @@
-package com.kaushal.blogapplication.DTO;
+package com.kaushal.blogapplication.dto;
 
-import com.kaushal.blogapplication.entities.Post;
 import jakarta.validation.constraints.*;
 import lombok.Getter;
 import lombok.Setter;
-
-import java.util.List;
 
 @Setter
 @Getter
 public class UserDTO {
 
-    private Long id;
+    private Long userId;
 
     @NotBlank
     @Size(min=4, message = "Username must be min of 4 characters")
@@ -30,6 +27,4 @@ public class UserDTO {
 
     @Pattern(regexp = "M|F", message = "Gender must be MALE or FEMALE")
     private String gender;
-
-    private List<Post> posts;
 }

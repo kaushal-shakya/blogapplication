@@ -1,6 +1,6 @@
 package com.kaushal.blogapplication.exceptions;
 
-import com.kaushal.blogapplication.DTO.CustomResponse;
+import com.kaushal.blogapplication.dto.CustomResponse;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.validation.FieldError;

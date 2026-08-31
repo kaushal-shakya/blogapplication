@@ -14,8 +14,7 @@ import java.util.Date;
 @Table(name="Posts")
 public class Post extends BaseModel {
 
-    @NotBlank
-    @Size(min=15, message = "Title must be longer than 15 characters")
+
     @Column(name = "post_title")
     private String title;
     private String content;
@@ -24,11 +23,11 @@ public class Post extends BaseModel {
 
     //Requirement: On post creation we have to tell what is the post category and user.
 
-    @ManyToOne
+    @ManyToOne(cascade = CascadeType.ALL)
     @JoinColumn(name = "category_id", referencedColumnName = "id") //
     private Category category;
 
-    @ManyToOne
+    @ManyToOne(cascade = CascadeType.ALL)
     @JoinColumn(name = "user_id", referencedColumnName = "id")
     private User user;
 }

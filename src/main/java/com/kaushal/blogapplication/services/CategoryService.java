@@ -1,7 +1,6 @@
 package com.kaushal.blogapplication.services;
 
-import com.kaushal.blogapplication.DTO.CategoryDTO;
-import org.springframework.stereotype.Service;
+import com.kaushal.blogapplication.dto.CategoryDTO;
 
 import java.util.List;
 

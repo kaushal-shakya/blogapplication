@@ -1,6 +1,6 @@
 package com.kaushal.blogapplication.serviceimpl;
 
-import com.kaushal.blogapplication.DTO.UserDTO;
+import com.kaushal.blogapplication.dto.UserDTO;
 import com.kaushal.blogapplication.entities.User;
 import com.kaushal.blogapplication.exceptions.ResourceNotFoundException;
 import com.kaushal.blogapplication.repositories.UserRepository;
@@ -9,7 +9,6 @@ import org.modelmapper.ModelMapper;
 import org.springframework.stereotype.Service;
 
 import java.time.LocalDateTime;
-import java.time.format.DateTimeFormatter;
 import java.time.temporal.ChronoUnit;
 import java.util.List;
 import java.util.stream.Collectors;
